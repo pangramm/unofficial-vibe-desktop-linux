@@ -1,7 +1,8 @@
 # Vibe Desktop for Linux (unofficial)
 
-Unofficial Linux AppImage of **[Mistral Vibe Desktop](https://mistral.ai)**, repackaged from Mistral's official
-Windows installer until there is an official Linux build.
+> **Archived.** Mistral now offers an [official Vibe Desktop build for Linux](https://mistral.ai/products/vibe/), so this unofficial package is no longer needed.
+
+This project repackaged Mistral's Windows installer as an unofficial Linux AppImage.
 
 > **Not affiliated with or endorsed by Mistral AI.** All app code belongs to Mistral AI; this repository only
 > contains the scripts that repackage it. If Mistral asks for this to be taken down, it will be.
